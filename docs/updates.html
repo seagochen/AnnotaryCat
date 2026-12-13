@@ -1,0 +1,42 @@
+---
+title: Updates
+permalink: /updates/
+updates: true
+description: What's new in AnnotaryCat: release notes and demo videos.
+---
+<div class="updates-page wrap">
+  <header class="updates-heading">
+    <p class="eyebrow"><span data-i18n="updatesLabel">RELEASE NOTES</span></p>
+    <h1 data-i18n="updatesTitle">What's new in AnnotaryCat</h1>
+    <p data-i18n="updatesIntro">New versions, new features and demo videos.</p>
+  </header>
+
+  <article class="update" id="v1-2-0">
+    <div class="update-meta">
+      <span class="update-version">1.2.0</span>
+      <time datetime="2026-12" data-i18n="u120Date">December 2026</time>
+    </div>
+    <div class="update-body">
+      <h2 data-i18n="u120Title">Numeric images and holdout sets</h2>
+      <p data-i18n="u120Intro">AnnotaryCat 1.2 grows into a local machine-learning workbench: label sensor data on its original values, keep a test set that training can never touch, and work with video and text.</p>
+
+      <figure class="update-video">
+        <a class="video-facade" href="https://www.youtube.com/watch?v=pemCKbRbwJ4" data-video="pemCKbRbwJ4" aria-label="Play the AnnotaryCat 1.2 demo video" data-i18n-aria="u120PlayAria">
+          <img src="{{ '/assets/screenshots/numeric-workbench.jpg' | relative_url }}" width="1280" height="800" loading="lazy" alt="A thermal trail-camera frame shown with the inferno colour map, two wild boar in labelled boxes, with the histogram and an exact pixel value in the side panel." data-i18n-alt="u120ShotAlt">
+          <span class="video-play" aria-hidden="true">▶</span>
+        </a>
+        <figcaption><span data-i18n="u120Video">Demo: from RAW sensor files to a trained and evaluated model (about 7 minutes, no narration).</span> <span data-i18n="u120VideoNote">Playing loads the video from YouTube.</span> <a href="https://www.youtube.com/watch?v=pemCKbRbwJ4"><span data-i18n="u120WatchYt">Watch on YouTube ↗</span></a></figcaption>
+      </figure>
+
+      <ul class="update-list">
+        <li><strong data-i18n="u120AHead">Numeric images (Pro).</strong> <span data-i18n="u120A">Depth, thermal and raw sensor data, read losslessly from a layout you describe or from your own Python reader. View it with colour maps and a histogram, read exact pixel values, and annotate detection, classification, labels, segmentation and descriptions. Your training code gets the original values.</span></li>
+        <li><strong data-i18n="u120BHead">Holdout sets.</strong> <span data-i18n="u120B">Lock part of a dataset so that training can never use it. Evaluate model versions on it (Pro) with a leakage check, per-class results and a side-by-side comparison. Tuning sets and grouped splits keep related items together.</span></li>
+        <li><strong data-i18n="u120CHead">Video and text.</strong> <span data-i18n="u120C">Video labels and video descriptions, text classification and text to text.</span></li>
+        <li><strong data-i18n="u120DHead">Your own storage (Pro).</strong> <span data-i18n="u120D">Datasets on S3-compatible object storage, and item-level sync with conflict resolution for remote projects.</span></li>
+        <li><strong data-i18n="u120EHead">AI assistants over MCP (Pro).</strong> <span data-i18n="u120E">Tools are grouped into toolsets, so an assistant such as Claude or Codex loads only what it needs.</span></li>
+        <li><strong data-i18n="u120FHead">A bigger free plan.</strong> <span data-i18n="u120F">Image classification and segmentation are now free, alongside object detection and captioning, as are text to text and video descriptions.</span></li>
+      </ul>
+    </div>
+  </article>
+</div>
+<script defer src="{{ '/assets/video.js' | relative_url }}"></script>
