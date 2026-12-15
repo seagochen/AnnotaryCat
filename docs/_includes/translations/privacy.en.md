@@ -6,8 +6,8 @@ Starting the app and annotating, saving and exporting local data require no netw
 
 ### Where your data stays
 
-- Images, videos, text, annotations and project settings stay on your computer: by default in the `AnnotaryCat` data folder in your Documents folder, or in a folder you choose for a project or on a disk you mount.
-- The app's own settings, logs, crash records and login keys stay in the app folder on this computer. Saved servers and SSH login keys are kept in a folder on this computer shared with Crescent from the same developer (`%APPDATA%\homology` on Windows); they never leave your computer and hold no project data or passwords. In the macOS sandboxed version both the data folder and the app folder are inside the app's container.
+- Images, videos, text, annotations and project settings stay on your computer: by default in the `AnnotaryCat` data folder in your Documents folder (in the Mac App Store version, a folder you choose the first time you start the app), or in a folder you choose for a project or on a disk you mount.
+- The app's own settings, logs, crash records and login keys stay in the app folder on this computer. Saved servers and SSH login keys are kept in a folder on this computer shared with Crescent from the same developer (`%APPDATA%\homology` on Windows); they never leave your computer and hold no project data or passwords. In the macOS sandboxed version the app folder is inside the app's container.
 - Logs record only command names, error codes and durations. They never record project data, annotations, file contents, parameter values or passwords. Your home folder appears in log lines as `~`.
 
 ### When data leaves your computer

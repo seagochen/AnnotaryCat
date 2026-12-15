@@ -6,8 +6,8 @@ Iniciar la aplicación y anotar, guardar y exportar datos locales no requiere re
 
 ### Dónde se guardan tus datos
 
-- Las imágenes, vídeos, textos, anotaciones y ajustes de proyecto permanecen en tu ordenador: de forma predeterminada en la carpeta de datos `AnnotaryCat` dentro de tu carpeta Documentos, o en una carpeta que elijas para un proyecto o en un disco que montes.
-- Los ajustes de la aplicación, registros, informes de fallos y claves de acceso permanecen en la carpeta de la aplicación en este equipo. Los servidores guardados y las claves de inicio de sesión SSH se guardan en una carpeta de este equipo compartida con Crescent, del mismo desarrollador (`%APPDATA%\homology` en Windows); nunca salen de tu ordenador y no contienen datos de proyectos ni contraseñas. En la versión de macOS con aislamiento, tanto la carpeta de datos como la de la aplicación están dentro del contenedor de la aplicación.
+- Las imágenes, vídeos, textos, anotaciones y ajustes de proyecto permanecen en tu ordenador: de forma predeterminada en la carpeta de datos `AnnotaryCat` dentro de tu carpeta Documentos (en la versión de Mac App Store, una carpeta que eliges la primera vez que abres la aplicación), o en una carpeta que elijas para un proyecto o en un disco que montes.
+- Los ajustes de la aplicación, registros, informes de fallos y claves de acceso permanecen en la carpeta de la aplicación en este equipo. Los servidores guardados y las claves de inicio de sesión SSH se guardan en una carpeta de este equipo compartida con Crescent, del mismo desarrollador (`%APPDATA%\homology` en Windows); nunca salen de tu ordenador y no contienen datos de proyectos ni contraseñas. En la versión de macOS con aislamiento, la carpeta de la aplicación está dentro del contenedor de la aplicación.
 - Los registros solo contienen nombres de comandos, códigos de error y duraciones. Nunca incluyen datos de proyectos, anotaciones, contenidos de archivos, valores de parámetros ni contraseñas. Tu carpeta personal se muestra como `~`.
 
 ### Cuándo salen datos de tu ordenador

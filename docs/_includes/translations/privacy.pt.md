@@ -6,8 +6,8 @@ Iniciar o aplicativo e anotar, salvar e exportar dados locais não exige rede. O
 
 ### Onde seus dados ficam
 
-- Imagens, vídeos, textos, anotações e configurações de projetos ficam no seu computador: por padrão na pasta de dados `AnnotaryCat` dentro da sua pasta Documentos, ou em uma pasta que você escolher para um projeto ou em um disco montado.
-- As configurações do aplicativo, logs, registros de falhas e chaves de acesso ficam na pasta do aplicativo neste computador. Os servidores salvos e as chaves de login SSH ficam em uma pasta deste computador compartilhada com o Crescent, do mesmo desenvolvedor (`%APPDATA%\homology` no Windows); eles nunca saem do seu computador e não contêm dados de projetos nem senhas. Na versão macOS em sandbox, tanto a pasta de dados quanto a pasta do aplicativo ficam no contêiner do aplicativo.
+- Imagens, vídeos, textos, anotações e configurações de projetos ficam no seu computador: por padrão na pasta de dados `AnnotaryCat` dentro da sua pasta Documentos (na versão da Mac App Store, uma pasta que você escolhe na primeira vez que abre o aplicativo), ou em uma pasta que você escolher para um projeto ou em um disco montado.
+- As configurações do aplicativo, logs, registros de falhas e chaves de acesso ficam na pasta do aplicativo neste computador. Os servidores salvos e as chaves de login SSH ficam em uma pasta deste computador compartilhada com o Crescent, do mesmo desenvolvedor (`%APPDATA%\homology` no Windows); eles nunca saem do seu computador e não contêm dados de projetos nem senhas. Na versão macOS em sandbox, a pasta do aplicativo fica no contêiner do aplicativo.
 - Os logs registram apenas nomes de comandos, códigos de erro e durações. Nunca registram dados de projetos, anotações, conteúdo de arquivos, valores de parâmetros ou senhas. Sua pasta pessoal aparece como `~` nos logs.
 
 ### Quando os dados saem do computador
